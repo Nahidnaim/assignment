@@ -1,0 +1,109 @@
+// Router and layout styles
+// .ant-layout {
+//   min-height: 100vh;
+// }
+
+.ant-layout-sider {
+  .ant-menu {
+    border-right: none;
+  }
+}
+
+// Global styles for router links
+.router-link {
+  text-decoration: none;
+  color: inherit;
+
+  &:hover {
+    text-decoration: none;
+    color: inherit;
+  }
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.ant-layout {
+  height: 100vh;
+  &-header {
+    padding: 0 24px;
+  }
+}
+
+/* utilities.css */
+.mb-8 {
+  margin-bottom: 8px !important;
+}
+.mb-16 {
+  margin-bottom: 16px !important;
+}
+.mb-24 {
+  margin-bottom: 24px !important;
+}
+.p-8 {
+  padding: 8px !important;
+}
+.p-16 {
+  padding: 16px !important;
+}
+.p-24 {
+  padding: 24px !important;
+}
+.text-center {
+  text-align: center !important;
+}
+
+// header styles
+.app-logo {
+  height: 44px;
+  margin: 16px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+.app-sidebar {
+  overflow: auto;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+}
+
+.app-header {
+  padding: 0 24px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.app-content {
+  padding: 24px;
+  overflow: initial;
+  &-inner {
+    background: #fff;
+    padding: 24px;
+    height: calc(100vh - 112px);
+    overflow-x: hidden;
+  }
+}
